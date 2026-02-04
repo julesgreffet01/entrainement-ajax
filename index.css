@@ -1,0 +1,37 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: content-box;
+	color: #2f2f2f;
+}
+
+body {
+		background: #fafafa;
+}
+
+.layout {
+	margin: auto;
+	width: 80vw;
+}
+
+.project-content {
+	margin-top: 50px;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.project-card {
+	border: 1px solid #e0e0e0;
+	border-radius: 15px;
+	padding: 5px 10px;
+	background-color: #9bbcff ;
+}
+
+.project-title {
+	font-size:20px;
+}
+
+h1 {
+	color: black;
+}

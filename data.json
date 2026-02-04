@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "total": 4,
+    "generatedAt": "2026-01-31T10:15:00Z"
+  },
+  "projects": [
+    {
+      "id": 1,
+      "name": "API Gestion Projets",
+      "status": "active",
+      "owner": {
+        "id": 12,
+        "firstname": "Lucas",
+        "lastname": "Martin"
+      },
+      "tasks": [
+        { "id": 101, "title": "Créer les routes", "done": true },
+        { "id": 102, "title": "Middleware auth", "done": false }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Dashboard Admin",
+      "status": "paused",
+      "owner": {
+        "id": 8,
+        "firstname": "Emma",
+        "lastname": "Durand"
+      },
+      "tasks": [
+        { "id": 201, "title": "Maquettes UI", "done": true },
+        { "id": 202, "title": "Intégration charts", "done": false },
+        { "id": 203, "title": "Tests E2E", "done": false }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "App Mobile",
+      "status": "active",
+      "owner": {
+        "id": 15,
+        "firstname": "Nolan",
+        "lastname": "Petit"
+      },
+      "tasks": []
+    },
+    {
+      "id": 4,
+      "name": "Refonte Site Web",
+      "status": "archived",
+      "owner": {
+        "id": 3,
+        "firstname": "Sarah",
+        "lastname": "Bernard"
+      },
+      "tasks": [
+        { "id": 401, "title": "Audit SEO", "done": true }
+      ]
+    }
+  ]
+}
